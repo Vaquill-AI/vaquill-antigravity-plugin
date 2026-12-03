@@ -1,0 +1,18 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "vaquill",
+  "displayName": "Vaquill AI US Statutes and Case Law",
+  "version": "1.0.0",
+  "description": "US statutes and regulations linked to official government sources, plus court opinions, dockets and judges, as data for your agent.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Check the legal rules this code relies on against the current statutes and regulations",
+    "Verify every statute and case citation in this file against the source text",
+    "Compare the data breach notice deadlines in California, New York and Texas, with citations"
+  ],
+  "author": { "name": "Vaquill AI", "url": "https://www.vaquill.ai" },
+  "homepage": "https://www.vaquill.ai/docs/integrations/mcp/antigravity",
+  "repository": "https://github.com/Vaquill-AI/vaquill-antigravity-plugin",
+  "license": "MIT",
+  "keywords": ["legal", "statutes", "regulations", "case-law", "citations", "compliance", "us-law"]
+}
